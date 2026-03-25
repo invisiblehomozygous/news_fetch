@@ -1,0 +1,175 @@
+{
+  "sites": [
+    {
+      "name": "新华网",
+      "urls": [
+        "https://www.xinhuanet.com"
+      ],
+      "category_hint": "politics",
+      "tier": 1,
+      "max_days": 2,
+      "title_min_length": 8,
+      "date_in_url": true,
+      "link_pattern": "",
+      "skip_words": [
+        "新华网",
+        "首页",
+        "登录",
+        "更多",
+        "客户端"
+      ]
+    },
+    {
+      "name": "人民网",
+      "urls": [
+        "http://www.people.com.cn"
+      ],
+      "category_hint": "politics",
+      "tier": 1,
+      "max_days": 2,
+      "title_min_length": 8,
+      "date_in_url": true,
+      "link_pattern": "",
+      "skip_words": [
+        "人民网",
+        "首页",
+        "登录",
+        "更多",
+        "客户端"
+      ]
+    },
+    {
+      "name": "央视新闻",
+      "urls": [
+        "https://news.cctv.com",
+        "https://tv.cctv.com"
+      ],
+      "category_hint": "politics",
+      "tier": 1,
+      "max_days": 2,
+      "title_min_length": 8,
+      "date_in_url": true,
+      "link_pattern": "",
+      "skip_words": [
+        "央视",
+        "CCTV",
+        "首页",
+        "登录",
+        "更多",
+        "客户端",
+        "直播"
+      ]
+    },
+    {
+      "name": "新浪新闻",
+      "urls": [
+        "https://news.sina.com.cn"
+      ],
+      "category_hint": "other",
+      "tier": 1,
+      "max_days": 2,
+      "title_min_length": 8,
+      "date_in_url": true,
+      "link_pattern": "",
+      "skip_words": [
+        "新浪",
+        "首页",
+        "登录",
+        "更多",
+        "客户端"
+      ]
+    },
+    {
+      "name": "网易新闻",
+      "urls": [
+        "https://www.163.com"
+      ],
+      "category_hint": "other",
+      "tier": 1,
+      "max_days": 1,
+      "title_min_length": 8,
+      "date_in_url": false,
+      "link_pattern": "/article/",
+      "skip_words": [
+        "网易",
+        "首页",
+        "登录",
+        "更多",
+        "客户端"
+      ]
+    },
+    {
+      "name": "腾讯新闻",
+      "urls": [
+        "https://news.qq.com"
+      ],
+      "category_hint": "other",
+      "tier": 1,
+      "max_days": 1,
+      "title_min_length": 8,
+      "date_in_url": false,
+      "link_pattern": "(new\\.qq\\.com/rain/a/|qq\\.com/omn/)",
+      "skip_words": [
+        "腾讯",
+        "首页",
+        "登录",
+        "更多",
+        "客户端"
+      ]
+    },
+    {
+      "name": "游民星空",
+      "urls": [
+        "https://www.gamersky.com"
+      ],
+      "category_hint": "gaming",
+      "tier": 2,
+      "max_days": 2,
+      "title_min_length": 6,
+      "date_in_url": true,
+      "link_pattern": "/\\d+_\\d+\\.shtml",
+      "skip_words": [
+        "游民星空",
+        "首页",
+        "登录",
+        "更多"
+      ]
+    },
+    {
+      "name": "17173",
+      "urls": [
+        "https://www.17173.com"
+      ],
+      "category_hint": "gaming",
+      "tier": 2,
+      "max_days": 2,
+      "title_min_length": 6,
+      "date_in_url": true,
+      "link_pattern": "",
+      "skip_words": [
+        "17173",
+        "首页",
+        "登录",
+        "更多"
+      ]
+    },
+    {
+      "name": "游侠网",
+      "urls": [
+        "https://www.ali213.net"
+      ],
+      "category_hint": "gaming",
+      "tier": 2,
+      "max_days": 2,
+      "title_min_length": 6,
+      "date_in_url": true,
+      "link_pattern": "",
+      "skip_words": [
+        "游侠网",
+        "首页",
+        "登录",
+        "更多"
+      ]
+    }
+  ]
+}

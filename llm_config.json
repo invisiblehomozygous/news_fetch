@@ -1,0 +1,43 @@
+{
+  "default_provider": "deepseek",
+  "providers": {
+    "openai": {
+      "api_key": "",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini",
+      "display_name": "OpenAI GPT"
+    },
+    "openrouter": {
+      "api_key": "",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "google/gemini-2.0-flash-001",
+      "display_name": "OpenRouter"
+    },
+    "gemini": {
+      "api_key": "",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "model": "gemini-2.0-flash",
+      "display_name": "Google Gemini"
+    },
+    "deepseek": {
+      "api_key": "",
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "display_name": "DeepSeek"
+    },
+    "glm": {
+      "api_key": "",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-4-flash",
+      "display_name": "智谱 GLM"
+    }
+  },
+  "analysis": {
+    "max_tokens": 2000,
+    "temperature": 0.7,
+    "language": "zh-CN"
+  },
+  "feishu": {
+    "webhook_url": ""
+  }
+}
